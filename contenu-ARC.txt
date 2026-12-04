@@ -1,0 +1,40 @@
+L'attaché de recherche clinique : au cœur de l'innovation médicale
+
+INTRODUCTION
+
+La recherche clinique joue un rôle essentiel dans les progrès de la médecine et l'amélioration de la prise en charge des patients. Elle regroupe l'ensemble des études réalisées auprès de volontaires, malades ou en bonne santé, dans le but d'évaluer l'efficacité et la sécurité de nouveaux médicaments, traitements ou dispositifs médicaux. Chaque année, des milliers d'essais cliniques sont réalisés dans le monde. Ces études sont soumises à des règles éthiques et réglementaires strictes, notamment les Bonnes Pratiques Cliniques (BPC), qui permettent de protéger les participants et d'assurer la fiabilité des résultats obtenus.
+
+Parmi les différents professionnels qui interviennent dans la recherche clinique, l'attaché de recherche clinique (ARC) occupe une place particulièrement importante. Il peut exercer au sein d'un laboratoire pharmaceutique, d'un organisme de recherche sous contrat (CRO) ou encore d'un établissement de santé. Sa principale mission consiste à assurer le bon déroulement des essais cliniques. Il fait le lien entre le promoteur, qui est à l'origine de l'étude, et les centres investigateurs, dans lesquels les patients sont recrutés et suivis. Il s'assure également que le protocole scientifique, les règles éthiques et la réglementation sont respectés, tout en veillant à la qualité des données recueillies.
+
+À la croisée des sciences, de la médecine et de l'innovation, ce métier demande de la rigueur, de l'organisation, de bonnes capacités de communication et un véritable esprit d'équipe. Il permet de contribuer au développement de nouveaux traitements et, indirectement, à l'amélioration de la santé des patients.
+
+Il est donc intéressant de se poser la question suivante : en quoi l'attaché de recherche clinique est-il indispensable pour garantir la qualité, la sécurité et la fiabilité des essais cliniques ?
+
+Pour répondre à cette problématique, nous présenterons dans un premier temps les principales missions de l'ARC ainsi que le cadre réglementaire dans lequel il exerce. Dans un deuxième temps, nous aborderons les compétences nécessaires et les difficultés rencontrées dans ce métier. Enfin, nous nous intéresserons aux perspectives d'évolution de cette profession.
+
+BIBLIOGRAPHIE COMMENTÉE
+
+LIVRE
+JABRE, Patricia, JOLY, Luc-Marie et ROY, Pierre-Marie. Guide pratique de recherche clinique. 2e éd. Paris : S-Editions, 2026. 276 p. ISBN 978-2-35640-361-2.
+
+Commentaire : Ce guide présente les bases méthodologiques de la recherche clinique et accompagne les différentes étapes d’un projet de recherche. Cette deuxième édition récente, présentée par Sorbonne Université et issue des travaux de spécialistes de la médecine d’urgence, constitue une ressource pertinente pour comprendre le contexte scientifique dans lequel intervient l’ARC. Elle éclaire notamment la nécessité d’une démarche rigoureuse pour obtenir des résultats fiables. Ce commentaire s’appuie sur la présentation de l’ouvrage, et non sur sa lecture intégrale.
+
+ARTICLE SCIENTIFIQUE
+KLATTE, Katharina, et al. Monitoring strategies for clinical intervention studies. Cochrane Database of Systematic Reviews [en ligne]. 2021, n° 12, MR000051. DOI : 10.1002/14651858.MR000051.pub2.
+
+Commentaire : Cette revue systématique compare différentes stratégies de monitoring des essais cliniques, notamment les méthodes ciblées en fonction des risques. Elle permet de comprendre comment adapter le contrôle de la qualité des données aux caractéristiques d’une étude, ce qui correspond à une mission essentielle de l’ARC. Publiée par Cochrane, elle repose sur une synthèse structurée de travaux scientifiques. Les auteurs soulignent toutefois que les données disponibles restent limitées, ce qui invite à nuancer les conclusions.
+
+SITE INTERNET N° 1
+APEC. Attaché de recherche clinique F/H [en ligne]. [Consulté le 3 décembre 2026]. Disponible à l’adresse : https://www.apec.fr/tous-nos-metiers/etudes-recherche-et-developpement/attache-de-recherche-clinique.html.
+
+Commentaire : Cette fiche métier détaille les activités de l’ARC, les compétences attendues, les conditions d’accès et les perspectives professionnelles. Elle est particulièrement utile pour relier la formation universitaire aux exigences du marché de l’emploi. L’Apec, organisme spécialisé dans l’emploi des cadres, apporte un éclairage professionnel complémentaire aux ressources scientifiques. Les indications sur les rémunérations et les débouchés restent susceptibles d’évoluer.
+
+SITE INTERNET N° 2
+LEEM. Attaché/e de recherche clinique [en ligne]. [Consulté le 3 décembre 2026]. Disponible à l’adresse : https://www.leem.org/referentiels-metiers/attachee-de-recherche-clinique.
+
+Commentaire : Le référentiel du Leem présente l’ARC dans le secteur des entreprises du médicament et précise les compétences mobilisées au cours du développement clinique. Il met également en évidence l’évolution du métier liée aux outils numériques et au suivi à distance. Cette ressource est pertinente pour comprendre les attentes des entreprises pharmaceutiques. Le Leem étant une organisation professionnelle de ce secteur, son point de vue est à compléter par celui d’autres organismes.
+
+SITE INTERNET N° 3
+ONISEP. Attaché / Attachée de recherche clinique [en ligne]. [Consulté le 3 décembre 2026]. Disponible à l’adresse : https://www.onisep.fr/ressources/univers-metier/metiers/attache-attachee-de-recherche-clinique.
+
+Commentaire : Cette fiche d’orientation décrit les missions quotidiennes de l’ARC, les qualités requises, les conditions de travail et les études permettant d’accéder à la profession. Elle présente notamment un niveau d’accès de bac + 5. En tant qu’organisme public d’information sur l’orientation, l’Onisep est une source adaptée à un projet d’études en licence Sciences de la Vie. Elle aide à envisager la poursuite d’études après la licence, en complément des informations fournies par les professionnels.
